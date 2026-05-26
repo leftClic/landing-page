@@ -106,7 +106,39 @@ button {
     
 }
 
+/* two */
 
+.two {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+
+.two-title {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.two-container {
+    display: flex;
+    gap: 50px;
+}
+
+.two-container img{
+    width: 180px;
+    height: 180px;
+    border: 6px solid #3882F6;
+    border-radius: 26px;
+}
+
+.two-container p {
+    width: 180px;
+    text-align: center;
+}
+/* 200x200 */
 /* three */
 
 .three {
