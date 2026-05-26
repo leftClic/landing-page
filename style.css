@@ -58,6 +58,14 @@ button {
     font-size: 24px;
 }
 
+.one,.two,.three,.four {
+    flex: auto;
+}
+
+.header,.footer{
+    flex: initial;
+}
+
 /* one */
 
 .one {
