@@ -138,11 +138,29 @@ button {
     width: 180px;
     text-align: center;
 }
-/* 200x200 */
+
 /* three */
 
 .three {
     background-color: #E5E7EB;
+    padding: 100px 200px;
+    gap: 10px;
+}
+
+.three-text,.three-sign,.three{
+    display: flex;
+    flex-direction: column;
+}
+
+.three-text {
+    font-size: 36px;
+    font-weight: 300;
+}
+
+.three-sign {
+    font-size: 24px;
+    font-weight: 700;
+    align-items: flex-end;
 }
 
 /* footer */
