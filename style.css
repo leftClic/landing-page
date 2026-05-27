@@ -156,6 +156,7 @@ button {
 .three-text {
     font-size: 36px;
     font-weight: 300;
+    align-items: center;
 }
 
 .three-sign {
