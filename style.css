@@ -39,6 +39,14 @@ button {
     border: 0;
 }
 
+.one,.two,.three,.four {
+    flex: auto;
+}
+
+.header,.footer{
+    flex: initial;
+}
+
 /* header */
 
 .header,.one,.footer{
@@ -58,13 +66,6 @@ button {
     font-size: 24px;
 }
 
-.one,.two,.three,.four {
-    flex: auto;
-}
-
-.header,.footer{
-    flex: initial;
-}
 
 /* one */
 
@@ -161,6 +162,56 @@ button {
     font-size: 24px;
     font-weight: 700;
     align-items: flex-end;
+}
+
+/* four */
+
+.four,.four-container,.four-left,.four-left-title,.four-left-text,.four-right {
+    display: flex;
+}
+
+.four {
+    justify-content: center;
+    align-items: center;
+    padding: 100px 200px;
+}
+
+.four-container{
+    background-color: #3882F6;
+    flex-direction: row;
+    padding: 50px 200px;
+    border-radius: 10px;
+    gap: 200px;
+    align-items: center;
+    
+}
+
+.four-left,.four-right {
+    flex: auto;
+}
+
+.four-left {
+    flex-direction: column;
+}
+
+.four-left-title {
+    color: #F9FAF8;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.four-left-text {
+    color: #E5E7EB;
+    font-size: 18px;
+}
+
+.four-right button {
+    background-color: #3882F6;
+    color: #F9FAF8;
+    font-size: 18px;
+    padding: 5px 30px;
+    border-radius: 5px;
+    border: 2px solid #F9FAF8;
 }
 
 /* footer */
